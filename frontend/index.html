@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Disease Prediction</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-medkit"></i>
+                <span>Multiple Disease Prediction System</span>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-btn active" data-form="diabetes">
+                    <i class="fas fa-diabetes"></i> Diabetes Prediction
+                </button>
+                <button class="nav-btn" data-form="heart">
+                    <i class="fas fa-heartbeat"></i> Heart Disease Prediction
+                </button>
+                <button class="nav-btn" data-form="parkinsons">
+                    <i class="fas fa-hand-sparkles"></i> Parkinson's Prediction
+                </button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="form-wrapper">
+                <div class="form-container active" id="diabetes-form">
+                    <h2>Diabetes Prediction</h2>
+                    <form id="diabetes-prediction-form">
+                        <div class="form-grid">
+                            <input type="text" id="Pregnancies" placeholder="Number of Pregnancies" required>
+                            <input type="text" id="Glucose" placeholder="Glucose Level" required>
+                            <input type="text" id="BloodPressure" placeholder="Blood Pressure value" required>
+                            <input type="text" id="SkinThickness" placeholder="Skin Thickness value" required>
+                            <input type="text" id="Insulin" placeholder="Insulin Level" required>
+                            <input type="text" id="BMI" placeholder="BMI value" required>
+                            <input type="text" id="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" required>
+                            <input type="text" id="Age" placeholder="Age of the Person" required>
+                        </div>
+                        <button type="submit">Get Diabetes Result</button>
+                    </form>
+                    <div class="result-box" id="diabetes-result"></div>
+                </div>
+
+                <div class="form-container" id="heart-form">
+                    <h2>Heart Disease Prediction</h2>
+                    <form id="heart-prediction-form">
+                        <div class="form-grid-3">
+                            <input type="text" id="age" placeholder="Age" required>
+                            <input type="text" id="sex" placeholder="Sex (1=M; 0=F)" required>
+                            <input type="text" id="cp" placeholder="Chest Pain types (0-3)" required>
+                            <input type="text" id="trestbps" placeholder="Resting Blood Pressure" required>
+                            <input type="text" id="chol" placeholder="Serum Cholestoral (mg/dl)" required>
+                            <input type="text" id="fbs" placeholder="Fasting Blood Sugar > 120 (1/0)" required>
+                            <input type="text" id="restecg" placeholder="Resting ECG results (0-2)" required>
+                            <input type="text" id="thalach" placeholder="Maximum Heart Rate achieved" required>
+                            <input type="text" id="exang" placeholder="Exercise Induced Angina (1/0)" required>
+                            <input type="text" id="oldpeak" placeholder="ST depression" required>
+                            <input type="text" id="slope" placeholder="Slope of the peak exercise ST segment" required>
+                            <input type="text" id="ca" placeholder="Major vessels (0-3)" required>
+                            <input type="text" id="thal" placeholder="Thal (0=normal; 1=fixed defect; 2=reversable defect)" required>
+                        </div>
+                        <button type="submit">Heart Disease Test Result</button>
+                    </form>
+                    <div class="result-box" id="heart-result"></div>
+                </div>
+
+                <div class="form-container" id="parkinsons-form">
+                    <h2>Parkinson's Disease Prediction</h2>
+                    <form id="parkinsons-prediction-form">
+                        <div class="form-grid-4">
+                            <input type="text" id="fo" placeholder="MDVP:Fo(Hz)" required>
+                            <input type="text" id="fhi" placeholder="MDVP:Fhi(Hz)" required>
+                            <input type="text" id="flo" placeholder="MDVP:Flo(Hz)" required>
+                            <input type="text" id="Jitter_percent" placeholder="MDVP:Jitter(%)" required>
+                            <input type="text" id="Jitter_Abs" placeholder="MDVP:Jitter(Abs)" required>
+                            <input type="text" id="RAP" placeholder="MDVP:RAP" required>
+                            <input type="text" id="PPQ" placeholder="MDVP:PPQ" required>
+                            <input type="text" id="DDP" placeholder="Jitter:DDP" required>
+                            <input type="text" id="Shimmer" placeholder="MDVP:Shimmer" required>
+                            <input type="text" id="Shimmer_dB" placeholder="MDVP:Shimmer(dB)" required>
+                            <input type="text" id="APQ3" placeholder="Shimmer:APQ3" required>
+                            <input type="text" id="APQ5" placeholder="Shimmer:APQ5" required>
+                            <input type="text" id="APQ" placeholder="MDVP:APQ" required>
+                            <input type="text" id="DDA" placeholder="Shimmer:DDA" required>
+                            <input type="text" id="NHR" placeholder="NHR" required>
+                            <input type="text" id="HNR" placeholder="HNR" required>
+                            <input type="text" id="RPDE" placeholder="RPDE" required>
+                            <input type="text" id="DFA" placeholder="DFA" required>
+                            <input type="text" id="spread1" placeholder="spread1" required>
+                            <input type="text" id="spread2" placeholder="spread2" required>
+                            <input type="text" id="D2" placeholder="D2" required>
+                            <input type="text" id="PPE" placeholder="PPE" required>
+                        </div>
+                        <button type="submit">Get Parkinson's Result</button>
+                    </form>
+                    <div class="result-box" id="parkinsons-result"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
